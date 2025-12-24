@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.contents {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgba(237, 234, 229);
+    width: 700px;
+    padding-top: 20px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+.logo {
+    background-color: rgba(237, 234, 229);
+}
+
+.logo img {
+    height: 50px;
+}

@@ -1,0 +1,16 @@
+.text {
+    font-family: 'Times New Roman', Times, serif;
+    padding-top: 200px;
+}
+
+h1 {
+    font-size: 42px;
+    padding-left: 6px;
+    font-family: "Modern Antiqua", serif;
+}
+
+p {
+    font-size: 18px;
+    padding-left: 6px;
+    font-family: "Poppins", sans-serif;
+}
